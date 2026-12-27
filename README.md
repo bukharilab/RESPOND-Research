@@ -61,3 +61,9 @@ This is a public research program hub, not a clinical product or a claim of clin
 **Principal investigator:** Syed Ahmad Chan Bukhari, Ph.D. · St. John's University, New York.
 
 [Lab](https://bukharilab.org/) · [Publications](https://scholar.google.com/citations?hl=en&user=JhWJ5PEAAAAJ) · [GitHub](https://github.com/bukharilab)
+
+## Research project page
+
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Project_page-efc04b?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/BukhariLab/RESPOND) [Bukhari Lab Research Atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas) · [Lab portfolio](https://github.com/bukharilab)
+
+**Trustworthy AI by Design — from data to deployment and beyond.**
